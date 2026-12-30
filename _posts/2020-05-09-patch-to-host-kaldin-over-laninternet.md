@@ -8,6 +8,7 @@ tags: []
 categories: []
 original_url: "https://iceraccoon.blogspot.com/2020/05/patch-to-host-kaldin-over-laninternet.html"
 ---
+
 {% include figure.liquid loading="eager" path="assets/img/blog/error-kaldin.jpg" class="img-fluid rounded z-depth-1" zoomable=true alt="Kaldin HTTP Status 500 error screenshot when accessed over LAN/Internet" %}
 
 192.168.43.118 is my ip in the illustration images.

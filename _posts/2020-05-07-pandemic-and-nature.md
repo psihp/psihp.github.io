@@ -8,6 +8,7 @@ tags: []
 categories: []
 original_url: "https://iceraccoon.blogspot.com/2020/05/pandemic-and-nature.html"
 ---
+
 {% include figure.liquid loading="eager" path="assets/img/blog/pandemic-and-nature.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Pandemic and Nature illustration" %}
 
 Corona is vast issue for Homo sapiens although being a pandemic, low at index of being deadliest; the terror of corona is very high. It’s not in even top 5 pandemics mankind faced but the more crucial factors that makes it worst are delocalization and wide spread of the pandemic in relatively very low time period, advancement in transportation by humans helped pandemic a lot. But Corona is very different from the outbreaks and pandemics of past in the sense that it have some positive impact on environment.
