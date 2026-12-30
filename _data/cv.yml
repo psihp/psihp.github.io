@@ -2,96 +2,157 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+      value: Ajay Pal
+    - name: Current Role
+      value: Research Associate I, Department of Neurobiology
+    - name: Institution
+      value: University of Texas Medical Branch (UTMB), Galveston, TX, USA
+    - name: ORCID
+      value: <a href="https://orcid.org/0009-0006-2654-194X" target="_blank" rel="noopener noreferrer">0009-0006-2654-194X</a>
+    - name: Contact
+      value: '<a href="https://www.linkedin.com/in/ajayskumar" target="_blank" rel="noopener noreferrer">LinkedIn (/ajayskumar)</a> &middot; <a href="https://x.com/ajay_p5" target="_blank" rel="noopener noreferrer">X (@ajay_p5)</a> <!-- TODO: verify Twitter/X URL -->'
+    - name: Summary
+      value: Inquisitive, driven, and enthusiastic individual with a wide range of interdisciplinary research interests. Quick learner committed to achieving objectives within specified time limits, with a logical and scientific temperament coupled with strong collaboration, management, and communication skills.
+
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Research Associate I
+      institution: <a href="https://www.utmb.edu/" target="_blank" rel="noopener noreferrer">University of Texas Medical Branch (UTMB)</a>
+      department: "Department of Neurobiology &middot; Supervisor: <a href='https://www.utmb.edu/dnb/faculty/bios/dr.-subo-yuan' target='_blank' rel='noopener noreferrer'>Dr. Subo Yuan</a>"
+      location: Galveston, TX, USA
+      year: Nov 2024 - Present
+      description:
+        - Investigation of pain pathways, with a special focus on neuropathic pain via systematic studies in mice.
+        - Pain induction via different agents and/or transgenic neuropathic pain model expressing HIV gp120 protein to study molecules acting as modulators and transmitters of pain.
+        - Behavioral studies to investigate the nature and degree of pain, alongside immunofluorescence, whole-organism imaging, and molecular techniques to study roles of target molecules in concerned pathways.
+        - "Responsibilities include animal care & management (genotyping and breeding), behavioral assays, tissue collection & processing, molecular and imaging work, and laboratory management (order processing, inventory management)."
+
+    - title: Project Associate I
+      institution: <a href="https://www.nbrc.ac.in/newweb/" target="_blank" rel="noopener noreferrer">DBT – National Brain Research Centre (NBRC)</a>
+      department: "Department of Cellular and Molecular Neuroscience &middot; Supervisor: <a href='https://www.nbrc.ac.in/newweb/research/groups/pankaj-seth' target='_blank' rel='noopener noreferrer'>Prof. Pankaj Seth</a>"
+      location: Manesar, Haryana, India
+      year: Feb 2022 - Sep 2024
+      description:
+        - Investigation of SARS-CoV-2 proteins for their role in neurodegeneration in cultured neurons.
+        - Packaged plasmids expressing different viral proteins into lentiviral vectors and assessed their impact on neurons via FACS; selected proteins with major impact for further study.
+        - Evaluated cell death pathways using markers and molecular assays (ICC, Immunoblotting, Co-IP, PLA) to verify interactions and involved pathways.
+        - Primary responsibilities included cell culture, FACS, lentivirus generation, and immunoblotting work (in collaboration with a Ph.D. scholar in the lab).
+
+    - title: Junior Research Associate
+      institution: <a href="https://www.aragen.com/" target="_blank" rel="noopener noreferrer">Aragen Life Sciences Private Limited</a>
+      department: Reagent Generation Division
+      location: Hyderabad, India
+      year: Oct 2021 - Feb 2022
+      description:
+        - Engaged in multiple confidential projects focused on protein expression, isolation, and purification.
+        - Primarily maintained cell lines (HEK293, CHO, SF9, and SF21), alongside molecular biology and microbiology work.
+
+    - title: Dissertation Student
+      institution: <a href="https://www.rgcb.res.in/" target="_blank" rel="noopener noreferrer">DBT – Rajiv Gandhi Centre for Biotechnology (RGCB)</a>
+      department: "Division of Regenerative Biology &middot; Supervisor: <a href='https://www.rgcb.res.in/jackson' target='_blank' rel='noopener noreferrer'>Dr. Jackson James</a>"
+      location: Thiruvananthapuram, Kerala, India
+      year: Jan 2021 - Jul 2021
+      description:
+        - Isolation of circular RNAs from growth cones of Retinal Ganglion Cells (RGCs) to correlate their physiological significance in relation to growth cone dynamics (establishment & guidance).
+        - Cloned a plasmid expressing ribosomal small subunit L10a fused with GFP flanked by LoxP sites and a plasmid with Cre recombinase under the Pou4F1 promoter (RGC-specific among retinal cells); prepared AAV viral vectors for both.
+        - Performed pull-down after transduction and assessed RNAs; also tested RNA isolation via microfluidic culture and patch pipette methods.
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: M.Sc. in Biotechnology (Molecular Diagnostics & DNA Profiling)
+      institution: Regional Centre for Biotechnology (RCB), Faridabad, Haryana, India
+      year: 2021
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - "CGPA: 7.5/9 (Percentage: 80%)"
+
+    - title: B.Sc. (Hons.) in Biotechnology
+      institution: Guru Jambheshwar University of Science & Technology (GJUS&T), Hisar, Haryana, India
+      year: 2019
       description:
-        - Description 1.
-        - Description 2.
+        - "Percentage: 67.3%"
 
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Intermediate
+      institution: Board of School Education Haryana (BSEH), Haryana, India
+      year: 2016
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+        - "Subjects: English, Hindi, Physics, Chemistry, Biology & Mathematics"
+        - "Percentage: 78%"
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
+- title: Professional Skills
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Animal Handling & Cell Culture
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - Mice (behavioral assays, treatment & injection, tissue collection & processing, breeding & genotyping)
+        - Primary cell culture, cell lines (HEK293, CHO, SF9, SF21), and microfluidic culture
+    - title: Molecular Biology
       items:
-        - Description 1.
-        - Description 2.
+        - PCRs, cloning, transformation, fluorescent protein tagging, CRISPR-Cas13 tagging
+        - Viral vector preparation (lentivirus, AAV), TRAP, RNA/DNA/protein isolations, quality & quantity assessments
+        - Immunoblotting, ICC, Co-IP, and PLA
+    - title: Microscopy & Analytical Instruments
+      items:
+        - Confocal microscopy and Transmission Electron Microscopy (TEM)
+        - FACS, Mass Spectrometer, and HPLC
+    - title: Microbiology
+      items:
+        - Culture, screening, isolation, and assessments
+    - title: Computational & Lab Management
+      items:
+        - Bioinformatics, basic coding & scripting
+        - Laboratory planning, inventory & order management, troubleshooting, and teamwork
 
-- title: Other Interests
+- title: Accomplishments & Fellowships
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - RGCB-DBT Fellowship (2019–2021)
+    - Qualified GATE-2022 Biotechnology (AIR 370), JGEEBILS (GS-2019), and IIT-JAM (BT & BL, 2019)
+    - Qualified NII PhD Entrance (2022), RGCB-MS Entrance (2019), and GJUST BS-MS Dual Degree Entrance (2016)
+    - 3rd Position in Extempore at GJUS&T Academic Fest (2019) & 3rd Position in Science Modelling Competition at District level (2015)
+
+- title: Certifications
+  type: list
+  contents:
+    - "Certification in Animal Handling — RGCB, Thiruvananthapuram <!-- TODO: verify year -->"
+    - "Certification in Cryo Electron Tomography — AIIMS, New Delhi <!-- TODO: verify year -->"
+
+- title: Conferences & Workshops
+  type: list
+  contents:
+    - 'Oral Talk: "SARS-CoV-2 induces death of in-vitro Neurons" — International Conference on Cellular & Molecular Electron Tomography <!-- TODO: verify year -->'
+    - 'Poster Presentation: "SARS-CoV-2 and Neuronal death" — 2nd National Workshop on Electron Tomography of Biological Specimens <!-- TODO: verify year -->'
+    - Attended Conferences (ICBN-2018, IACR-2020, IAN-2022, SNIP-2023) & Workshops (Computational Biology & Bioinformatics; Electron Tomography of Biological Specimens)
+
+- title: Science Communication & Mentorship
+  type: list
+  contents:
+    - Mentored interns across career stages for research methodologies & technical skills.
+    - Presented work at multiple conferences and other presentation events.
+    - Promoted scientific literacy to rural India via outreach activities.
+    - Hosted lab visits for school students to cultivate early engagement and interest in STEM.
+
+- title: Social Contribution
+  type: list
+  contents:
+    - "NSS Volunteer (India): Conducted community environmental cleaning initiatives."
+    - "Active Donor: Regularly contributed blood and platelets."
+    - "Study Participant: Volunteered for various scientific research studies."
+    - "Lab Mentor: Trained and guided interns in research techniques."
+
+- title: Hobbies & Interests
+  type: list
+  contents:
+    - Automation & Web designing
+    - Gaming (RPG & Chess)
+    - Electronics Board development
+    - IoT & ROM development
+
+- title: References
+  type: list
+  contents:
+    - "<b>Dr. Subo Yuan, MD-Ph.D.</b> — Assistant Professor, Department of Neurobiology, The University of Texas Medical Branch, Galveston, TX, USA"
+    - "<b>Prof. Pankaj Seth</b> — Scientist – VII & Senior Professor, Department of Cellular and Molecular Neuroscience, DBT – National Brain Research Centre, Manesar, Gurugram, Haryana, India"
+    - "<b>Dr. Jackson James</b> — Scientist – G, Division of Regenerative Biology, DBT – Rajiv Gandhi Centre for Biotechnology, Thiruvananthapuram, Kerala, India"
+    - "<b>Dr. Parag Sakharam Khursade</b> — Scientific Associate, Reagent Generation Division, Aragen Life Sciences Private Limited, Hyderabad, Telangana, India"

@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Selected projects and research initiatives.
 nav: true
 nav_order: 3
 display_categories: [work, fun]
@@ -62,4 +62,5 @@ horizontal: false
   </div>
   {% endif %}
 {% endif %}
+<p class="text-muted mt-4"><em>More to be added</em></p>
 </div>

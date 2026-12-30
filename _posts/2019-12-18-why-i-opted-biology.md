@@ -1,0 +1,20 @@
+---
+layout: post
+title: "Why i opted Biology"
+date: "2019-12-18T09:54:00.003-08:00"
+last_updated: "2020-06-12T10:57:35.876-07:00"
+description: ""
+tags: []
+categories: []
+original_url: "https://iceraccoon.blogspot.com/2019/12/why-i-opted-biology.html"
+---
+
+If I am asked in general surely I will say “to get rid of mathematics” but this seems more of a constraint than a choice. Most of students used to decide this after their secondary education (Metric or 10<sup>th</sup>) and surely many of them choose one subject out of mathematics and biology over another just to get rid of left one. Many of them choose because their friends choose a particular one and many just don’t know, they just want to be in science and made random choice, also some choose a particular subject because their parents asks them for same and some are career oriented and chooses a stream based on the career need and don’t get bothered of their interest.
+
+But why I choose biology may not fit any of above reasons. I was never that much interested in biology, computer science was my first major interest and then come space and astronomy and in 3<sup>rd</sup> preference I would rather say my last preference biology lies. I changed my school after metric so definitely no influence of friend circle as there were no friends initially. My mother really never cared of subject and just wished that I should perform well and it doesn’t matters which subject I perform. Thinking about career options I always just wished to be in science so again nothing about subject. And lastly I never was a person which can decide anything randomly. I always been a binary kind of person and there were 3 choices, I never had thought before of subject which I can choose as I was equally influenced by physics, biology and computer science; chemistry was lower hand and never liked that.
+
+I used to like mathematics but was very lazy in practicing that so I never am a good friend of mathematics. This led me to binary choice of subject with calculation and subject with theory. No matter how I used to like that subject I can’t go for that as I never practiced that and never confident of that. By the time I was in metric I get to know a number of things about my other interests and the new facts I came across were much fascinating. After metric I didn’t made any decision of choosing one but I preferred mathematics over biology as a main subject and went for both. The main reason for my decision was my laziness. Then after my senior secondary education I realized that I got somewhat away from mathematics in the due course. The general options for a biology person in graduation didn’t used to include the physics and computer science, but my educational institute provided me with physics, mathematics and a little portion of computer science but by this time it was very hard for me to work with mathematics. Although mathematics was with me till my graduation but the stamp of secondary subject makes things difficult.
+
+After graduation as per my car oriented suggestion and advises from known I decided to go with masters in Biology. But at this time too I was wishing if I could go with computer science, my physics interest discontinued due to my distant behavior with mathematics. I used to think that physics do need mathematics but computer science can exempt that, but very soon I realized that I can work practically in computer science with low mathematics knowledge but career needs high mathematics knowledge.
+
+Although my other interests were dropped due to scarcity of mathematics but I didn’t opted biology due to that reason it was my interest, not primary but it was. I used to convince myself that I never choose biology; I am just perusing it in parallel to my other interests. I still work with my other interests too. I used to give most of my after-class time to computer science. I know I can’t understand anything in well manner this way but knowing something of everything is also good if it allows me to go with my interests. Biology is more of my career oriented work now but my interests are now my hobbies.

@@ -2,6 +2,7 @@
 layout: default
 permalink: /blog/
 title: blog
+description: "eXpress: open source part of my thinking"
 nav: true
 nav_order: 1
 pagination:
@@ -25,7 +26,9 @@ pagination:
 
   <div class="header-bar">
     <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
+    {% if blog_description_size > 0 %}
+      <h2>{{ site.blog_description }}</h2>
+    {% endif %}
   </div>
   {% endif %}
 

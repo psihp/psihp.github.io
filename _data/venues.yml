@@ -1,9 +1,11 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"J. Neurosci.":
+  url: https://www.jneurosci.org/
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"J. Pain":
+  url: https://www.jpain.org/
+  color: "#8b1e3f"
 
-"Vision":
-  color: "#009f36"
+"NIPT":
+  url: https://www.degruyterbrill.com/journal/key/nipt/html
+  color: "#00796b"
