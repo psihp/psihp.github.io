@@ -9,3 +9,7 @@
 "NIPT":
   url: https://www.degruyterbrill.com/journal/key/nipt/html
   color: "#00796b"
+
+"Cell Death Dis.":
+  url: https://www.nature.com/cddis/
+  color: "#b71c1c"

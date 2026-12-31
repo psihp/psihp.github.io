@@ -1,8 +1,8 @@
 ---
 layout: page
-permalink: /teaching/
-title: mentorship
-description: Laboratory mentorship, science communication, and STEM outreach.
+permalink: /community-service/
+title: community service
+description: Community service, laboratory mentorship, science communication, and STEM outreach.
 nav: true
 nav_order: 6
 ---
