@@ -30,13 +30,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "GitHub profile and open-source repositories.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
         },{id: "nav-cv",
           title: "cv",
           description: "Curriculum Vitae — Education, research experience, skills, accomplishments, and academic service.",
@@ -44,12 +37,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-mentorship",
-          title: "mentorship",
-          description: "Laboratory mentorship, science communication, and STEM outreach.",
+        },{id: "nav-community-service",
+          title: "community service",
+          description: "Community service, laboratory mentorship, science communication, and STEM outreach.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/teaching/";
+            window.location.href = "/community-service/";
           },
         },{id: "post-covid-19-and-china",
         
